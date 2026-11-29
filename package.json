@@ -1,0 +1,9 @@
+{
+  "name": "simulado-hackerrank",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:f1": "node --test tests/fase1.test.js",
+    "test:f2": "node --test tests/fase2.test.js"
+  }
+}
